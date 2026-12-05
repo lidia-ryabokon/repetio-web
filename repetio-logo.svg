@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" role="img" aria-label="Repetio Wortbildmarke: Zwei gestapelte Karteikarten mit Wiederholungsbogen und Schriftzug Repetio">
+  <title>Repetio Wortbildmarke</title>
+  <!-- Hintere Karteikarte (Warmes Bernstein) -->
+  <rect x="10" y="16" width="34" height="26" rx="5" fill="#B45309" opacity="0.92"/>
+  <!-- Vordere Karteikarte (Tiefes Petrol) -->
+  <rect x="4" y="22" width="34" height="26" rx="5" fill="#0D5C63"/>
+  <!-- Minimalistischer Wiederholungsbogen (Rhythmus / Welle) -->
+  <path d="M12 35 C16 29, 24 29, 28 35" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="28" cy="35" r="2.5" fill="#FFFFFF"/>
+  <!-- Wortbestandteil: Repetio -->
+  <text x="56" y="43" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#0D5C63">Repetio</text>
+</svg>

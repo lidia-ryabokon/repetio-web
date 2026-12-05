@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – Repetio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Zum Hauptinhalt springen</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="Repetio Startseite">
+        <img src="assets/img/repetio-logo.svg" alt="Repetio Logo – Zwei gestapelte Karteikarten mit Wiederholungsbogen">
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Webshop</a></li>
+          <li><a href="about.html">About us &amp; Marken</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="urheberrecht.html">Urheberrecht</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <h1>Kontakt (Aufgabe 6)</h1>
+      <p>
+        Du hast Fragen zu <strong>Repetio</strong>, zu einer Lizenz oder möchtest eine Barriere melden?
+        Erreiche uns direkt oder nutze das untenstehende Kontaktformular.
+      </p>
+
+      <h2>Kontaktdaten</h2>
+      <p>
+        <strong>Repetio Software e.U.</strong><br>
+        Inhaberin: Lidia Ryabokon<br>
+        Musterstraße 12/231, 1040 Wien, Österreich<br>
+        E-Mail: <a href="mailto:repetio.lernen@gmail.com">repetio.lernen@gmail.com</a><br>
+        Telefon: <a href="tel:+43123456789">+43 1 234 56 789</a>
+      </p>
+
+      <h2>Kontaktformular</h2>
+      <p class="form-hint">
+        Alle mit * markierten Felder sind Pflichtfelder.
+      </p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="contact-name">Vor- und Nachname *</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-email">E-Mail-Adresse *</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="name@beispiel.at">
+        </div>
+
+        <div class="form-group">
+          <label for="contact-topic">Anliegen</label>
+          <select id="contact-topic" name="topic">
+            <option value="allgemein">Allgemeine Frage zu Repetio</option>
+            <option value="lizenz">Frage zu Lizenz / Kauf</option>
+            <option value="barrierefreiheit">Hinweis zur Barrierefreiheit</option>
+            <option value="datenschutz">Datenschutzanfrage</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-message">Ihre Nachricht *</label>
+          <textarea id="contact-message" name="message" rows="5" required></textarea>
+        </div>
+
+        <p class="form-hint">
+          Informationen zur Verarbeitung Ihrer Angaben finden Sie in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.
+        </p>
+
+        <button type="submit" class="btn btn-primary">Nachricht absenden</button>
+      </form>
+
+      <div id="contact-status" class="status-message" role="status" aria-live="polite" tabindex="-1" hidden></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Repetio Software e.U.</h2>
+          <p>Schlichte, barrierefreie Lernkarten-Software aus Wien.</p>
+        </div>
+        <div>
+          <h2>Produkt &amp; Unternehmen</h2>
+          <ul>
+            <li><a href="index.html">Webshop</a></li>
+            <li><a href="about.html">About us &amp; Marken</a></li>
+            <li><a href="urheberrecht.html">Urheberrecht &amp; Credits</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Rechtliches &amp; Barrierefreiheit</h2>
+          <ul>
+            <li><a href="lizenz.html">Lizenzbedingungen</a></li>
+            <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+            <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+            <li><a href="impressum.html">Impressum</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p style="margin: 0;">© 2026 Repetio Software e.U. – Alle Rechte vorbehalten.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

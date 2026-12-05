@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120" role="img" aria-label="Farbmarke Repetio: Tiefes Petrol (#0D5C63) mit Akzentfarbe Warmes Bernstein (#B45309)">
+  <title>Repetio Farbmarke</title>
+  <rect x="0" y="0" width="260" height="120" rx="12" fill="#0D5C63"/>
+  <text x="20" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Repetio Tiefes Petrol</text>
+  <text x="20" y="76" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" fill="#E6FFFA">HEX #0D5C63</text>
+  <text x="20" y="98" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" fill="#E6FFFA">RGB (13, 92, 99)</text>
+
+  <rect x="276" y="0" width="144" height="120" rx="12" fill="#B45309"/>
+  <text x="292" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Akzentfarbe</text>
+  <text x="292" y="76" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" fill="#FFFBEB">#B45309</text>
+  <text x="292" y="98" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13" fill="#FFFBEB">RGB (180,83,9)</text>
+</svg>
